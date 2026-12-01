@@ -1,5 +1,7 @@
 # Phishing Website Detection Using Machine Learning
 
+**Author:** Sravani Bethelly, MS Computer Science, Wayne State University
+
 This project presents a machine learning-based approach to detecting phishing websites using structured URL and domain-level features. Developed as an individual academic project for the CSC 5800 – Intelligent Systems course, it demonstrates the feasibility of using traditional ML models to address real-world cybersecurity challenges.
 
 ## Project Overview
@@ -93,5 +95,5 @@ To run this project locally:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-username/phishing-ml.git
-   cd project_IS
+   git clone https://github.com/sravanibet/phishing-website-detection.git
+   cd phishing-website-detection
